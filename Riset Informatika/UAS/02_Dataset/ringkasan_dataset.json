@@ -1,0 +1,18 @@
+{
+  "sumber": "Sethy, P. K. (2020). Rice leaf disease image samples. Mendeley Data, V1. doi:10.17632/fwcj7stb8r.1",
+  "total_citra": 5932,
+  "citra_rusak_dibuang": 0,
+  "kelompok_hampir_duplikat": 1800,
+  "citra_dalam_kelompok_duplikat": 5597,
+  "kelompok_lintas_kelas": 0,
+  "ambang_hamming": 4,
+  "seed": 42,
+  "rasio": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "data_dir": "/content/work/images",
+  "mask_cocok": 5932,
+  "mask_dir": "/content/work/masks"
+}
