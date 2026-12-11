@@ -1,0 +1,12 @@
+{
+  "proporsi_energi": {
+    "median_ConvNeXt-Tiny": 0.12299522012472153,
+    "median_DeiT-Small": 0.013388433493673801,
+    "p_value": 2.9455823879221546e-109
+  },
+  "iou": {
+    "median_ConvNeXt-Tiny": 0.12844702467343977,
+    "median_DeiT-Small": 0.0,
+    "p_value": 7.526961447810424e-122
+  }
+}

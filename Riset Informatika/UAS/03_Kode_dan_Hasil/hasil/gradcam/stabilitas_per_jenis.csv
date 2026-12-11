@@ -1,0 +1,7 @@
+Jenis kerusakan,Pearson ConvNeXt-Tiny,Pearson DeiT-Small,SSIM ConvNeXt-Tiny,SSIM DeiT-Small
+Gaussian noise,0.539,0.317,0.556,0.362
+Defocus blur,0.653,0.451,0.62,0.459
+Motion blur,0.755,0.517,0.688,0.496
+Kompresi JPEG,0.668,0.502,0.635,0.484
+Terlalu terang,0.825,0.627,0.768,0.602
+Terlalu gelap,0.813,0.481,0.737,0.495

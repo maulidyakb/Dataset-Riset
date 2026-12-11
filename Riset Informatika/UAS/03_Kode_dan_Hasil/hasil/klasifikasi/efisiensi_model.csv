@@ -1,0 +1,3 @@
+model,parameter_juta,latensi_gpu_ms,latensi_cpu_ms
+ConvNeXt-Tiny,27.82,16.71,122.1
+DeiT-Small,21.67,6.35,134.4

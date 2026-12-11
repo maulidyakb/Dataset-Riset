@@ -1,0 +1,11 @@
+[
+  {
+    "b": 2,
+    "c": 0,
+    "metode": "binomial eksak",
+    "statistik": null,
+    "p_value": 0.5,
+    "seed": 42,
+    "signifikan": false
+  }
+]

@@ -1,0 +1,13 @@
+Jenis,Tingkat,b (hanya ConvNeXt-Tiny benar),c (hanya DeiT-Small benar),Metode,p-value,"Signifikan (p<0,05)",Lebih unggul
+Gaussian noise,3,20,42,chi-kuadrat,0.0077,Ya,DeiT-Small
+Gaussian noise,5,40,200,chi-kuadrat,0.0,Ya,DeiT-Small
+Defocus blur,3,49,46,chi-kuadrat,0.8374,Tidak,—
+Defocus blur,5,95,87,chi-kuadrat,0.6038,Tidak,—
+Motion blur,3,24,23,chi-kuadrat,1.0,Tidak,—
+Motion blur,5,55,42,chi-kuadrat,0.2231,Tidak,—
+Kompresi JPEG,3,9,74,chi-kuadrat,0.0,Ya,DeiT-Small
+Kompresi JPEG,5,16,260,chi-kuadrat,0.0,Ya,DeiT-Small
+Terlalu terang,3,2,6,binomial eksak,0.2891,Tidak,—
+Terlalu terang,5,38,40,chi-kuadrat,0.9099,Tidak,—
+Terlalu gelap,3,77,3,chi-kuadrat,0.0,Ya,ConvNeXt-Tiny
+Terlalu gelap,5,154,6,chi-kuadrat,0.0,Ya,ConvNeXt-Tiny

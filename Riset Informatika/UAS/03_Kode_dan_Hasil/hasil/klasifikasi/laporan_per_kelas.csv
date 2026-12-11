@@ -1,0 +1,9 @@
+model,kelas,presisi,recall,f1,jumlah
+ConvNeXt-Tiny,Hawar daun bakteri,100.0,100.0,100.0,237
+ConvNeXt-Tiny,Blas,100.0,98.61,99.3,216
+ConvNeXt-Tiny,Bercak cokelat,98.77,100.0,99.38,240
+ConvNeXt-Tiny,Tungro,100.0,100.0,100.0,196
+DeiT-Small,Hawar daun bakteri,100.0,99.16,99.58,237
+DeiT-Small,Blas,99.07,98.61,98.84,216
+DeiT-Small,Bercak cokelat,98.77,100.0,99.38,240
+DeiT-Small,Tungro,100.0,100.0,100.0,196

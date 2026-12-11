@@ -1,0 +1,7 @@
+Jenis kerusakan,ConvNeXt-Tiny,DeiT-Small,Selisih (ConvNeXt − DeiT)
+Gaussian noise,81.04,87.72,-6.68
+Defocus blur,93.18,92.91,0.27
+Motion blur,97.01,96.43,0.58
+Kompresi JPEG,83.47,96.77,-13.3
+Terlalu terang,97.91,98.2,-0.29
+Terlalu gelap,98.45,90.25,8.2
